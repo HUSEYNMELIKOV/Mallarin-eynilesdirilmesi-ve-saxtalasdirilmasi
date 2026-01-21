@@ -57,7 +57,7 @@ let Data = [
   {
     "question": "Kəmiyyət saxtalaşdırması hamsı variantda düzgün qeyd edilmişdir?",
     "options": {
-      "A": "əhəmiyyətlıdərəcədə malın parametrlərinin icazə verilən normalardan kənara çıxması ilə istehlakçının aldadılmasıdır.",
+      "A": "əhəmiyyətlı dərəcədə malın parametrlərinin icazə verilən normalardan kənara çıxması ilə istehlakçının aldadılmasıdır.",
       "B": "malın orqanoleptiki xüsusiyyətlərinin yaxşılaşdırılması üçün və bu zaman başqa istehlak xassələrinin dəyişməsilə qida və qeyri-qida qatqılarının istifadəsi, və ya yüksək dərəcəli keyfiyyəti olan malın əvəz olunması ilə saxtalaşdırmadır",
       "C": "bir və ya bir neçə oxşar əlamətlərinin qoruyub saxlanılması şərtilə tam və ya natamam malın başqa növ və sortla əvəz olunması ilə saxtalaşdırmadır",
       "D": "əhəmiyyətsiz dərəcədə malın parametrlərinin icazə verilən normalardan kənara çıxması ilə istehlakçının aldadılmasıdır",
@@ -297,7 +297,7 @@ let Data = [
     "correct_answer": "A"
   },
   {
-    "question": "Aşağıdakılardanhansi variantda keyfiyyət saxtalaşdırması düzgün olaraq göstərilmişdir?",
+    "question": "Aşağıdakılardan hansi variantda keyfiyyət saxtalaşdırması düzgün olaraq göstərilmişdir?",
     "options": {
       "A": "malın əsl istehlak xassələrınə görə onların yüksək qiymətliliyini imitasiya edərək istehlakçını yayındırmaq məqsədilə reseptdə göstərilməyən əlavələrdən istifadə edilərək məhsulun saxtalaşdırılmasıdır",
       "B": "bir və ya bir neçə oxşar əlamətin saxlanmasi ilə, malin başqa növdə və ya adda əvəzedicisi ilə tam və ya qismən əvəz edilməsi yolu ilə həyata keçirilən saxtalaşdırmalardir",
@@ -563,10 +563,10 @@ let Data = [
   {
     "question": "yararlı məhsul Hansı məhsullar hesab olunur?",
     "options": {
-      "A": "Normativ-texniki sənədləşməyə uyğun gələn məhsullar",
+      "A": "Normativ-texniki sənədləşməyə uyğun gələnməyən məhsullar",
       "B": "Əhəmiyyətli qüsurları olan mallar",
       "C": "Kritik qüsuru olan mallar",
-      "D": "Normativ-texniki sənədləşməyə uyğun gələnməyən məhsullar",
+      "D": "Normativ-texniki sənədləşməyə uyğun gələn məhsullar",
       "E": "Kənarlaşdırılmayan qüsuru olan mallar"
     },
     "correct_answer": "A"
@@ -574,9 +574,9 @@ let Data = [
   {
     "question": "variantlardan hansi Qüsur anlayışının düzgün vermısdir?",
     "options": {
-      "A": "Məhsulun təyin edilmiş tələblərə uyğunsuzluğu qüsur adlanır",
+      "A": "Məhsulun başqa məhsula hər hansı bır uyğunsuzluğu qüsur adlanır",
       "B": "Məhsulun keyfiyyətliliyi qüsur adlanır",
-      "C": "Məhsulun başqa məhsula hər hansı bır uyğunsuzluğu qüsur adlanır",
+      "C": "Məhsulun təyin edilmiş tələblərə uyğunsuzluğu qüsur adlanır",
       "D": "Məhsulun növ mənsubiyyətinin təyini qüsur adlanır",
       "E": "Məhsulun saxtalaşdırılması qüsur adlanır"
     },
@@ -640,8 +640,8 @@ let Data = [
   {
     "question": "Hazır məhsulun keyfiyyəti və xassəlri nədən asılılığı yoxdur?",
     "options": {
-      "A": "Istehsal texnologiyasının müddətindən",
-      "B": "Yarımfabrikatın təbiətindən",
+      "A": "Yarımfabrikatın təbiətindən",
+      "B": "Istehsal texnologiyasının müddətindən",
       "C": "Xammalın təbiətindən",
       "D": "Xammalın xassəsinden",
       "E": "Xammalın keyfiyyətindən"
@@ -651,8 +651,8 @@ let Data = [
   {
     "question": "Məhsulların keyfiyyətli saxlanması üçün aşağıda göstərilən şərtlərdən hansını yerinə yetirmək vacib deyil?",
     "options": {
-      "A": "-malları uyğun mallara qonşuluqda saxlanması",
-      "B": "-malların çeşidlənməsi",
+      "A": "-malların çeşidlənməsi",
+      "B": "-malları uyğun mallara qonşuluqda saxlanması",
       "C": "-malların düzgün qablaşdırmasına əməl edilməsi",
       "D": "-gəmirici, həşarət və mikroorqanizmlərdən qorunması",
       "E": "-lazımi nəmlik, temperatur və işıqlanma rejimini təmin edilməsi"
@@ -772,9 +772,9 @@ let Data = [
   {
     "question": "Standart dedikdə nə nəzərdə tutulur?",
     "options": {
-      "A": "Eyni növdən olan bir qrup məhsul üçün və lazım gəldikdə konkret məhsula, onların emal qaydası, istehsalı və istifadəsi həmçinin başqa standartlaşma obyektlərinə Nazirlər Kabineti tərəfindən qoyulan normativ texniki sənədlərdir",
+      "A": "Ərzaq mallarının keyfiyyətinin öz təyinatlarına uyğun olaraq, müəyyən istehlak tələblərini təmin etmək yararlığını şərtləndirən xüsusıyyətlərin cəmidir",
       "B": "Əmtəələrin eyni çəkidə, həcmdə, keyfiyyətdə və tərkibdə olmasıdır",
-      "C": "Ərzaq mallarının keyfiyyətinin öz təyinatlarına uyğun olaraq, müəyyən istehlak tələblərini təmin etmək yararlığını şərtləndirən xüsusıyyətlərin cəmidir",
+      "C": "Eyni növdən olan bir qrup məhsul üçün və lazım gəldikdə konkret məhsula, onların emal qaydası, istehsalı və istifadəsi həmçinin başqa standartlaşma obyektlərinə Nazirlər Kabineti tərəfindən qoyulan normativ texniki sənədlərdir",
       "D": "Istənilən çoxluğun (material, əmtəə, xassələr, varlıq) nisbətən ümumi xarakterik nişanələrinə görə müxtəlif səviyyəli ayrı-ayrı kateqoriyalar və ya qruplara məntiqi qaydada bölünmə prosesidir",
       "E": "Yeyinti məhsullarının keyfiyyətini uzun müddət saxlamaq üçün müxtəlif üsullarla işlənməsidir"
     },
@@ -1091,10 +1091,10 @@ let Data = [
   {
     "question": "Azərbaycanda hansı sahədə ilk dəfə qiymət fəaliyyətinin lazımlı mərhələsi kimi eyniləşdirmənin prosedurunu nəzərdə tutan normativ-hüquqi sənədlər qəbul edilmişdir?",
     "options": {
-      "A": "Məhsulun və xidmətlərin sertifikatlaşdırılması sahəsində",
+      "A": "Ticarət sahəsində",
       "B": "İstehsalat sahəsində",
       "C": "Keyfiyyətə nəzarət sahəsində",
-      "D": "Ticarət sahəsində",
+      "D": "Məhsulun və xidmətlərin sertifikatlaşdırılması sahəsində",
       "E": "İstehlak sahəsində"
     },
     "correct_answer": "A"
@@ -1198,6 +1198,7 @@ let Data = [
     },
     "correct_answer": "A"
   },
+  
   {
     "question": "Xalis şərab – dedikdə hansı məhsul nəzərdə tutlur ?",
     "options": {
@@ -1432,8 +1433,8 @@ let Data = [
   {
     "question": "Neçə mərhələdə çayda eşilmə gedir?",
     "options": {
-      "A": "2",
-      "B": "3",
+      "A": "3",
+      "B": "2",
       "C": "1",
       "D": "4",
       "E": "5"
